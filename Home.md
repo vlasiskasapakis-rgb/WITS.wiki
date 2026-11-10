@@ -3,9 +3,6 @@
 ## 📦 WITS Unity Asset
 WITS uses IVR to support inclusive design through realistic simulations of disabilities. Its custom IVR asset, compatible with Unity and the XR Interaction Toolkit, lets users switch between impairments easily, helping designers better understand accessibility needs.
 
-[🔗 WITS Unity Asset Download](https://tinyurl.com/nnsnvwac)
-[🎥 Watch the WITS Documentation Video](https://youtu.be/bX7ua0AJof0)
-
 ## 🎯 Goals
 - Promote inclusive design through empathy-building experiences
 - Provide educational tools for teachers and design students
