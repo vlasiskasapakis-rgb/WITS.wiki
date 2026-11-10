@@ -1,7 +1,7 @@
 **WITS** introduces Immersive Virtual Reality (IVR) into the early stages of inclusive product design to build empathy and understanding among design professionals and students. By simulating the experiences of people with visual and motor impairments, WITS helps users gain deeper insight into the challenges this population faces. The project gives higher education teachers cutting-edge tools and materials to enrich their teaching, while encouraging the creation of more accessible, user-friendly products and environments.
 
 ## 📦 WITS Unity Asset
-WITS uses IVR to support inclusive design through realistic simulations of disabilities. Its custom IVR asset, compatible with Unity and the XR Interaction Toolkit, lets users switch between impairments easily, helping designers better understand accessibility needs.
+[[text](https://drive.google.com/file/d/1cBJ1Ht4dENyywNlQXc9pKWrM1M9AUlQk/view?usp=sharing)](url)
 
 ## 🎯 Goals
 - Promote inclusive design through empathy-building experiences
